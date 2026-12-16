@@ -21,7 +21,7 @@ A Minecraft plugin for **Paper 26.x**. No resource pack or client mod needed.
  
 ## Installation
  
-1. Download `AdvancedStones.jar` from [Releases](../../releases/latest).
+1. Download the latest `AdvancedStones` jar from [Releases](../../releases/latest).
 2. Put it in your server's `plugins` folder and restart the server.
 3. Stones are **off** on first install. Turn them on with `/stone admin on`.
 4. To see one right away, use `/stone admin now`.
